@@ -1,6 +1,7 @@
 # Choosing Between LangGraph, OpenAI Agents SDK, Google ADK, and Microsoft Agent Framework
 
-This repository supports A4: "Choosing Between LangGraph, OpenAI Agents SDK, Google ADK, and Microsoft Agent Framework: A Production Trade-Off Story".
+This repository provides an offline deterministic decision matrix for evaluating agent framework
+trade-offs under explicit production constraints.
 
 It is an offline, deterministic decision matrix. It scores framework records against explicit project constraints. It is not a benchmark, does not call external services, and does not claim that one framework is right for every context.
 
@@ -25,7 +26,7 @@ The framework notes are conservative summaries based on official documentation v
 - Google ADK docs redirect: https://google.github.io/adk-docs/
 - Microsoft Agent Framework: https://learn.microsoft.com/en-us/agent-framework/
 
-The scoring values are editorial inputs for the article's trade-off story, not measured performance numbers.
+The scoring values are review inputs for a constraint analysis, not measured performance numbers.
 
 ## Run
 

@@ -1,4 +1,4 @@
-"""Deterministic framework scoring for article-oriented trade-off analysis."""
+"""Deterministic framework scoring for constraint-oriented trade-off analysis."""
 
 from __future__ import annotations
 

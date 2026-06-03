@@ -12,4 +12,4 @@ The official reference presents LangGraph as a framework for building resilient 
 
 LangGraph is represented in this matrix as strong on explicit graph control, durable state, checkpoint-oriented execution, and human review paths. The matrix treats cloud deployment as a separate criterion because the reference material distinguishes framework capability from deployment services.
 
-Use this profile when the article scenario values explicit state transitions and long-running workflow control. Do not read the score as a benchmark or a universal recommendation.
+Use this profile when the scenario values explicit state transitions and long-running workflow control. Do not read the score as a benchmark or a universal recommendation.

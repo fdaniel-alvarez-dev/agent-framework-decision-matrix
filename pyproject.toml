@@ -5,7 +5,7 @@ description = "Offline deterministic constraint scoring for agent framework trad
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "Andela Article Research" }]
+authors = [{ name = "Daniel Alvarez" }]
 dependencies = []
 
 [project.optional-dependencies]

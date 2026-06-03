@@ -4,7 +4,7 @@ This project models framework choice as a constraint exercise.
 
 ## Why Constraints Instead of Benchmarks
 
-Agent frameworks vary across orchestration style, state handling, ecosystem integration, provider coupling, deployment posture, observability, and human review. A single synthetic benchmark would hide the architectural decisions the article needs to explain.
+Agent frameworks vary across orchestration style, state handling, ecosystem integration, provider coupling, deployment posture, observability, and human review. A single synthetic benchmark would hide the architectural decisions the matrix is intended to make explicit.
 
 The matrix therefore asks a narrower question:
 
