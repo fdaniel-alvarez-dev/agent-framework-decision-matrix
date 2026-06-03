@@ -8,6 +8,12 @@ license = { text = "MIT" }
 authors = [{ name = "Andela Article Research" }]
 dependencies = []
 
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.5",
+]
+
 [project.scripts]
 agent-framework-decision-matrix = "src.decision_matrix:main"
 
