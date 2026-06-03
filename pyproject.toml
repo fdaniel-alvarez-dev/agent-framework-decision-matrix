@@ -1,0 +1,23 @@
+[project]
+name = "agent-framework-decision-matrix"
+version = "0.1.0"
+description = "Offline deterministic constraint scoring for agent framework trade-offs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Andela Article Research" }]
+dependencies = []
+
+[project.scripts]
+agent-framework-decision-matrix = "src.decision_matrix:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

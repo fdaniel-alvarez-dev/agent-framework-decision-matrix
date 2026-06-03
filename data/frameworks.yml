@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "criteria": [
+    "graph_control",
+    "durable_state",
+    "typed_code",
+    "vendor_portability",
+    "cloud_native_deployment",
+    "observability_hooks",
+    "human_review",
+    "ecosystem_integration"
+  ],
+  "frameworks": [
+    {
+      "id": "langgraph",
+      "name": "LangGraph",
+      "source_urls": [
+        "https://reference.langchain.com/python/langgraph/overview"
+      ],
+      "capabilities": {
+        "graph_control": 5,
+        "durable_state": 5,
+        "typed_code": 4,
+        "vendor_portability": 4,
+        "cloud_native_deployment": 3,
+        "observability_hooks": 4,
+        "human_review": 5,
+        "ecosystem_integration": 4
+      },
+      "notes": [
+        "Official reference describes LangGraph as a framework for resilient language agents as graphs.",
+        "Official reference lists checkpointing, storage, prebuilt agents, CLI, SDK, supervisor, and swarm packages."
+      ]
+    },
+    {
+      "id": "openai_agents_sdk",
+      "name": "OpenAI Agents SDK",
+      "source_urls": [
+        "https://platform.openai.com/docs/guides/agents-sdk/",
+        "https://openai.github.io/openai-agents-js/guides/agents/"
+      ],
+      "capabilities": {
+        "graph_control": 3,
+        "durable_state": 3,
+        "typed_code": 4,
+        "vendor_portability": 2,
+        "cloud_native_deployment": 4,
+        "observability_hooks": 4,
+        "human_review": 4,
+        "ecosystem_integration": 5
+      },
+      "notes": [
+        "Official guide describes agents as configured with instructions, model, and tools.",
+        "Official documentation includes orchestration, guardrails, results and state, and observability topics."
+      ]
+    },
+    {
+      "id": "google_adk",
+      "name": "Google ADK",
+      "source_urls": [
+        "https://adk.dev/",
+        "https://google.github.io/adk-docs/"
+      ],
+      "capabilities": {
+        "graph_control": 4,
+        "durable_state": 4,
+        "typed_code": 4,
+        "vendor_portability": 3,
+        "cloud_native_deployment": 5,
+        "observability_hooks": 4,
+        "human_review": 4,
+        "ecosystem_integration": 5
+      },
+      "notes": [
+        "Official home page describes ADK as an open-source agent development framework available in multiple languages.",
+        "Official home page highlights graph workflows, context management, deployment, tools, sessions, and memory."
+      ]
+    },
+    {
+      "id": "microsoft_agent_framework",
+      "name": "Microsoft Agent Framework",
+      "source_urls": [
+        "https://learn.microsoft.com/en-us/agent-framework/"
+      ],
+      "capabilities": {
+        "graph_control": 4,
+        "durable_state": 4,
+        "typed_code": 5,
+        "vendor_portability": 3,
+        "cloud_native_deployment": 5,
+        "observability_hooks": 4,
+        "human_review": 4,
+        "ecosystem_integration": 5
+      },
+      "notes": [
+        "Official documentation positions Agent Framework for robust, future-proof agentic AI solutions.",
+        "Official documentation includes agents, tools, conversations, memory and persistence, workflows, hosting, and Azure integrations."
+      ]
+    }
+  ]
+}

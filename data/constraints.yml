@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scenarios": [
+    {
+      "id": "regulated_enterprise",
+      "title": "Regulated enterprise assistant with audit and cloud governance needs",
+      "disqualify_on_minimum_failure": true,
+      "weights": {
+        "graph_control": 2,
+        "durable_state": 5,
+        "typed_code": 4,
+        "vendor_portability": 3,
+        "cloud_native_deployment": 5,
+        "observability_hooks": 5,
+        "human_review": 5,
+        "ecosystem_integration": 4
+      },
+      "minimums": {
+        "durable_state": 4,
+        "observability_hooks": 4,
+        "human_review": 4
+      }
+    },
+    {
+      "id": "graph_heavy_orchestration",
+      "title": "Long-running graph workflow with explicit state transitions",
+      "disqualify_on_minimum_failure": true,
+      "weights": {
+        "graph_control": 5,
+        "durable_state": 5,
+        "typed_code": 3,
+        "vendor_portability": 3,
+        "cloud_native_deployment": 2,
+        "observability_hooks": 4,
+        "human_review": 4,
+        "ecosystem_integration": 3
+      },
+      "minimums": {
+        "graph_control": 4,
+        "durable_state": 4
+      }
+    },
+    {
+      "id": "provider_native_speed",
+      "title": "Provider-native prototype moving toward production controls",
+      "disqualify_on_minimum_failure": false,
+      "weights": {
+        "graph_control": 2,
+        "durable_state": 2,
+        "typed_code": 3,
+        "vendor_portability": 1,
+        "cloud_native_deployment": 4,
+        "observability_hooks": 4,
+        "human_review": 3,
+        "ecosystem_integration": 5
+      },
+      "minimums": {
+        "ecosystem_integration": 4
+      }
+    }
+  ]
+}
